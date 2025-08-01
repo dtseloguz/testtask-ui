@@ -1,0 +1,15 @@
+.meteorites-header-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.meteorites-header-filter-container {
+  display: flex;
+}
+
+.meteorites-header-sort-container {
+  display: flex;
+  gap: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}

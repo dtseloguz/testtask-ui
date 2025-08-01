@@ -1,0 +1,8 @@
+.handle-year-range-container {
+  display: flex;
+}
+.handle-year-range-autocomplete {
+  margin: 8px;
+  height: 40px;
+  width: 120px;
+}
