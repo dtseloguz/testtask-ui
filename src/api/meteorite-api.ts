@@ -32,15 +32,15 @@ export const fetchMeteorites = async (
   sort: SortModel
 ): Promise<MeteoritsModel[]> => {
   const params = new URLSearchParams({
-    "Sort.Property": sort.property,
-    "Sort.Type": sort.type,
     ...(searchName && { Name: searchName }),
     ...(filters?.recClass && { RecClass: filters.recClass }),
     ...(filters?.year?.from && { From: filters.year.from.toString() }),
     ...(filters?.year?.to && { To: filters.year.to.toString() }),
   });
 
-  const response = await fetch(`${BASE_URL}?${params}`);
+  const response = await fetch(
+    `${BASE_URL}/${sort.property}/${sort.type}?${params}`
+  );
   return handleResponse<MeteoritsModel[]>(response);
 };
 
